@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="layout">
+
+  <h2>Weather App</h2>
+
+
+  <div id="weatherApp"></div>
+  
+    <input type="text" class="city-name" name="input_box" id="Input" placeholder="Enter city ">
+
+    <button id="inputButton" onclick="weatherInfo()">Get Weather</button>
+  
+    
+
+  <div class="update">
+
+      <button id="location" onclick="getLocation()">Use prescise location</button>
+    
+
+    <div id="weatherIn">
+				<class="animate__animated animate__fadeIn">
+				
+    
+    <span style='font-size:100px;'>&#9925;</span>
+    <h3 id="city-name"></h3>
+			<div id="weather-data"></div>
+	
+    <p id="temperature"></p>
+    <p id="humidity"></p>
+    <p id="description"></p>
+    <p id="wind-speed"></p>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
